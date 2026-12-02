@@ -20,7 +20,7 @@
         }
 
         .container {
-            max-width: 950px;
+            max-width: 1000px;
             margin: auto;
             background: #ffffff;
             padding: 30px;
@@ -34,6 +34,14 @@
             font-size: 28px;
             margin-bottom: 25px;
             letter-spacing: 1px;
+        }
+
+        h3 {
+            text-align: center;
+            color: #74658f;
+            font-size: 22px;
+            margin-top: 40px;
+            margin-bottom: 20px;
         }
 
         .logo {
@@ -122,13 +130,50 @@
             background-color: #faf9fc;
         }
 
+        /* Subject Details Table */
+
+        .subject-table {
+            border-collapse: separate;
+            border-spacing: 5px;
+            min-width: 650px;
+        }
+
+        .subject-table th {
+            background-color: #c9f0d0;
+            color: #466d51;
+            font-size: 15px;
+            padding: 16px 10px;
+        }
+
+        .subject-table td {
+            background-color: #d9eff8;
+            color: #4c6575;
+            font-weight: 600;
+            padding: 16px 10px;
+            border-radius: 8px;
+        }
+
+        .subject-table th:first-child,
+        .subject-table td:first-child {
+            width: 9%;
+        }
+
+        .subject-table th:nth-child(2),
+        .subject-table td:nth-child(2) {
+            width: 20%;
+        }
+
+        .subject-table th:last-child,
+        .subject-table td:last-child {
+            width: 71%;
+        }
+
         td {
             transition: transform 0.2s ease;
         }
 
         td:not(.empty):hover {
-            transform: scale(1.04);
-            cursor: pointer;
+            transform: scale(1.02);
         }
 
         @media (max-width: 600px) {
@@ -144,9 +189,19 @@
                 font-size: 22px;
             }
 
+            h3 {
+                font-size: 19px;
+            }
+
             th, td {
                 padding: 14px 8px;
                 font-size: 12px;
+            }
+
+            .subject-table th,
+            .subject-table td {
+                font-size: 12px;
+                padding: 13px 7px;
             }
         }
     </style>
@@ -159,9 +214,10 @@
         <h2>My Weekly Timetable</h2>
 
         <div class="logo">
-            <img src="/static/logo.png"
-                 alt="College Logo">
+            <img src="/static/logo.png" alt="College Logo">
         </div>
+
+        <!-- WEEKLY TIMETABLE -->
 
         <div class="table-wrapper">
             <table>
@@ -219,6 +275,69 @@
                     <td class="career">CAREER</td>
                     <td class="web">WEB</td>
                     <td class="empty"></td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- SUBJECT DETAILS TABLE -->
+
+        <h3>Subject Details</h3>
+
+        <div class="table-wrapper">
+            <table class="subject-table">
+
+                <tr>
+                    <th>S. No.</th>
+                    <th>Subject Code</th>
+                    <th>Subject Name</th>
+                </tr>
+
+                <tr>
+                    <td>1.</td>
+                    <td>19AI301</td>
+                    <td>PYTHON PROGRAMMING(PYTN)</td>
+                </tr>
+
+                <tr>
+                    <td>2.</td>
+                    <td>19AI302</td>
+                    <td>ENGINEERING DESIGN AND MODELLING(EDM)</td>
+                </tr>
+
+                <tr>
+                    <td>3.</td>
+                    <td>19EE305</td>
+                    <td>BASIC ELECTRICAL,ELECTRONICS AND MEASUREMENT ENGINEERING(BEEE)</td>
+                </tr>
+
+                <tr>
+                    <td>4.</td>
+                    <td>19MA201</td>
+                    <td>CALCULUS AND MATRIX ALGEBRA(MATHS)</td>
+                </tr>
+
+                <tr>
+                    <td>5.</td>
+                    <td>19CS305</td>
+                    <td>COMPUTER ARCHITECTURE(CA)</td>
+                </tr>
+
+                <tr>
+                    <td>6.</td>
+                    <td>19AI414</td>
+                    <td>FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT(WEB)</td>
+                </tr>
+
+                <tr>
+                    <td>7.</td>
+                    <td>19EN101</td>
+                    <td>COMMUNICATIVE ENGLISH(CE)</td>
+                </tr>
+
+                <tr>
+                    <td>8.</td>
+                    <td>19EY708</td>
+                    <td>CAREER DEVELOPMENT SKILLS(CDS)</td>
                 </tr>
 
             </table>
